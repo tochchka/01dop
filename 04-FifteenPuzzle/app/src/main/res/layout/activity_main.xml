@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:orientation="vertical"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#0C1830">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingLeft="16dp" android:paddingRight="16dp" android:paddingTop="12dp" android:text="@string/app_name"
+        android:textColor="#EDF8FF" android:textStyle="bold" android:textSize="26sp"/>
+    <TextView android:id="@+id/score" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingLeft="16dp" android:paddingRight="16dp" android:paddingTop="4dp" android:paddingBottom="4dp"
+        android:textColor="#83D5FF" android:textSize="18sp"/>
+    <ru.tochchka.androidcourse.fifteen.GameView android:id="@+id/game"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:contentDescription="@string/playfield"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:paddingLeft="16dp" android:paddingRight="16dp"
+        android:text="@string/instructions" android:textColor="#B9D2E8" android:textSize="15sp"/>
+    <Button android:id="@+id/again" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp" android:layout_marginRight="16dp" android:layout_marginTop="6dp" android:layout_marginBottom="6dp"
+        android:text="@string/again"/>
+</LinearLayout>

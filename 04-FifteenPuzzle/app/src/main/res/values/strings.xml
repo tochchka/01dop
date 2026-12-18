@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Пятнашки</string>
+    <string name="instructions">Нажми на плитку рядом с пустой клеткой</string>
+    <string name="again">Перемешать</string>
+    <string name="score">Ходы: %1$d</string>
+    <string name="playfield">Игровое поле: Пятнашки</string>
+</resources>

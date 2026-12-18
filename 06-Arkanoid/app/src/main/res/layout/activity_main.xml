@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:orientation="vertical" android:background="#111827"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <ru.tochchka.androidcourse.arkanoid.GameView
+        android:id="@+id/gameView"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout android:id="@+id/buttons"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:paddingHorizontal="8dp" android:paddingBottom="8dp">
+        <Button android:id="@+id/newGame"
+            android:text="@string/new_game"
+            android:textSize="12sp" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/challenge"
+            android:text="@string/challenge" android:textSize="12sp"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+        <Button android:id="@+id/pause"
+            android:text="@string/pause" android:textSize="12sp"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+    </LinearLayout>
+</LinearLayout>

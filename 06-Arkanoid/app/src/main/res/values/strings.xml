@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Арканоид</string>
+    <string name="new_game">Новая игра</string>
+    <string name="challenge">3 уровня</string>
+    <string name="pause">Пауза</string>
+    <string name="resume">Продолжить</string>
+</resources>
