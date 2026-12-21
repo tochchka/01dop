@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Змейка</string>
+    <string name="instructions">Свайп меняет направление</string>
+    <string name="again">Заново</string>
+    <string name="score">Счёт: %1$d</string>
+    <string name="playfield">Игровое поле: Змейка</string>
+</resources>

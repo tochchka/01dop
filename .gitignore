@@ -1,6 +1,17 @@
 .gradle/
+.kotlin/
 .idea/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
 local.properties
-/build/
-/app/build/
 *.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
+
+# Local reference checkouts, not part of the project
+.teacher/
